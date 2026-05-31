@@ -1,0 +1,2 @@
+"""Freelance Hunter application package."""
+
